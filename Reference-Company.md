@@ -15,3 +15,6 @@
 
 6. [Gradient notebook](https://www.paperspace.com/gradient/notebooks)
 "A platform building, scaling and serving ML applications, choose any runtime(tensor flow, PyTorch ...), choose any GPU (v100 ...), choose any cloud to deploy (AWS,...)
+
+7. [Run.ai](https://www.run.ai)
+"The Leading GPU Orchestration Platform for AI/ML Teams, Squeeze up to 10x more from your GPU infrastructure and unlock enterprise-grade MLOps workflows across clouds."
