@@ -1,6 +1,8 @@
 1. [Hugggingface inference api](https://huggingface.co/inference-api)
 "We have built the most robust, secure and efficient AI infrastructure to handle production level loads with unmatched performance and reliability. +50k state-of-the-art models"
 
+"Manage with Hub, Train with AutoTrain, Demo with Spaces, Serve with Inference API"
+
 2. [Aqueduct](https://github.com/aqueducthq/aqueduct) 
 "An open-source orchestration layer for machine learning, Eliminate MLOps complexity"
 
