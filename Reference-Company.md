@@ -18,3 +18,6 @@
 
 7. [Run.ai](https://www.run.ai)
 "The Leading GPU Orchestration Platform for AI/ML Teams, Squeeze up to 10x more from your GPU infrastructure and unlock enterprise-grade MLOps workflows across clouds."
+
+8. [Latent AI](https://latentai.com/)
+"Optimized and Secure AI at the Edge")
