@@ -1,0 +1,5 @@
+- Performance Testing 
+  - https://locust.io/
+  - https://cloud.google.com/architecture/measuring-and-tuning-the-performance-of-a-tensorflow-inference-system
+  - https://blog.salesforceairesearch.com/benchmarking-tensorrt-inference-server/
+  - https://clear.ml/blog/increase-huggingface-triton-throughput-by-193/
