@@ -1,4 +1,3 @@
-
 ## Open source large model
 - Stable Diffusion
 - LLaMA (7B - 65B)
