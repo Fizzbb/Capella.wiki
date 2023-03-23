@@ -1,6 +1,7 @@
 
-## Open source model
-
+## Open source large model
+-- Stable Diffusion
+-- LLaMA (7B - 65B)
 ## Framework to train (3D parallelism, tensor, pipeline, data)
 ### Pytorch
 - Megatron-LM (Nvidia, model parallelism framework for transformer based large model)
