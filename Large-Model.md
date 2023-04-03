@@ -10,5 +10,7 @@
 - @jax.pjit
 - @jax.pmap
 
-## Train step
+## Train Techniques
+- Peft, Lora ([link](https://www.youtube.com/watch?v=YVU5wAA6Txo))
+
 ## Framework to serve
