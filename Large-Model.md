@@ -5,7 +5,7 @@
 ### Pytorch
 - Megatron-LM (Nvidia, model parallelism framework for transformer based large model)
 - DeepSpeed (Microsoft, model parallelism framework)
-- PyTorch FSDP
+- PyTorch [FSDP](https://pytorch.org/blog/introducing-pytorch-fully-sharded-data-parallel-api/) (data parallel, but model and optimizer are sharded among workers)
 ### JAX
 - @jax.pjit
 - @jax.pmap
