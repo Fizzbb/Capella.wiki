@@ -9,6 +9,7 @@
 ### JAX
 - @jax.pjit
 - @jax.pmap
+- [Alpa](https://ai.googleblog.com/2022/05/alpa-automated-model-parallel-deep.html), auto model parallel for deep learning
 
 ## Train Techniques
 - Peft, Lora ([link](https://www.youtube.com/watch?v=YVU5wAA6Txo))
