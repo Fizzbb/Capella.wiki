@@ -14,4 +14,5 @@
 ## Fine-tune Techniques
 - Peft, Lora ([link](https://www.youtube.com/watch?v=YVU5wAA6Txo))
 
-## Framework to serve
+## Framework/SDK to serve
+- TensorRT, optimize inference using techniques such as quantization, layer and tensor fusion, kernel tuning, and others on NVIDIA GPUs
